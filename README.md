@@ -11,3 +11,6 @@
 - skills.md
 - projects.md
 - .gitignore
+
+# Ссылка
+https://github.com/jukkorupcioner/my-it-portfolio/tree/notmain
